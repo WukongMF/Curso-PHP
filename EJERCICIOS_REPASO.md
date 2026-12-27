@@ -1,10 +1,5 @@
 # Ejercicios de repaso — de lo más sencillo a lo más "difícil"
 
-Basados en lo que ya tienes en este folder. Sugerencia: crea una carpeta `16_repaso/` y un archivo por ejercicio.
-Regla de oro: **no busques la solución hasta haberlo intentado 20 minutos.**
-
----
-y
 ## Nivel 1 — Variables, tipos, constantes, operadores (01–06)
 
 1. **Ficha personal.** Crea variables `$nombre`, `$edad`, `$altura` (float) y `$estudiante` (bool). Imprímelas en una sola frase con comillas dobles y luego otra vez concatenando con `.`. Haz `var_dump` de cada una.
@@ -102,4 +97,3 @@ Cada uno de estos archivos tiene algo raro. Encuéntralo, explica por qué pasa 
 
 ---
 
-Cuando termines alguno, pásamelo y lo reviso.

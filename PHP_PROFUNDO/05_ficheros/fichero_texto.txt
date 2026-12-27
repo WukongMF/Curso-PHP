@@ -1,0 +1,3 @@
+Hola, estoy aprendiendo a usar ficheros
+
+y ahora se como se usa el fgets y el fgetc con whileMira sin manosMira sin manosMira sin manosMira sin manosMira sin manosMira sin manosMira sin manosMira sin manosMira sin manosMira sin manos

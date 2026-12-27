@@ -1,0 +1,29 @@
+primeros pasos
+variables y tipos
+constantes
+operadores
+condicionales
+Bucles
+Bloques de ejercicios 1
+Funciones
+includes
+arrays
+Bloque de ejercicios 2
+
+
+Landing page.
+Informacion requerida.
+Como quieren que interactue la persona con la pagina.
+Diseño propio/diseño desde cero(tipografia, logos, etc)
+Sitio web de referencia
+Informacion general de contacto
+Medios de contacto
+Servicios y costos ofrecidos(opcional)
+Como es requerida la ubicacion(Por medio de redireccionamiento a google maps o un mapa visual en la pagina)
+Que elementos o informacion requieren que tenga el sitio
+
+En base a esto se puede hacer un plan de trabajo(actividades a realizar) y un presupuesto.
+
+
+
+

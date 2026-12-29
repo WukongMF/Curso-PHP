@@ -10,9 +10,9 @@ Ejercicio 2.
 */
 function email_filter($correo){
      if(!filter_var($correo, FILTER_VALIDATE_EMAIL)){
-            echo "<h1>El correo '$correo' no es válido</h1>";
+            echo "<h1>El correo".htmlspecialchars($correo)."no es válido</h1>";
         }else {
-        echo "<h1>El correo '$correo' es válido</h1>";
+        echo "<h1>El correo".htmlspecialchars($correo)." es válido</h1>";
     }
 }
 

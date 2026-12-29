@@ -19,8 +19,8 @@
 
             <label for="sexo">Sexo: </label>
         <p>
-            Mujer: <input type="checkbox" name="sexo" value="Mujer" />
-            Hombre: <input type="checkbox" name="sexo" value="Hombre"/>
+            Mujer: <input type="radio" name="sexo" value="Mujer" />
+            Hombre: <input type="radio" name="sexo" value="Hombre"/>
         </p>
 
             <label for="color">Color: </label>

@@ -6,11 +6,11 @@
  * del mismo en la web
  */
  
-//setcookie("nombre", "Valor que solo puede ser texto", "caducidad", "ruta de la cooike", "dominio")
+//setcookie("nombre", "Valor que solo puede ser texto", "caducidad", "ruta de la cookie", "dominio")
 setcookie("micookie", "valor de mi galleta");
 
 //cookie con expiracion
-setcookie("unyear", "valor de mi cookie de 365 dias", time()+(60*60*24*365));
+setcookie("montly", "valor de mi cookie de 30 dias", time()+(60*60*24*30));
 header('Location:ver_cookies.php ');
 
 //

@@ -22,7 +22,7 @@ Cada ejercicio de `16_repaso` empieza con un comentario que explica el enunciado
 | 3 | Funciones, strings e includes (13–17) | ✅ |
 | 4 | Arrays (18–23) | ✅ |
 | 5 | Formularios y validación (24–27) | ✅ |
-| 6 | Sesiones y cookies (28–31) | ⬜ |
+| 6 | Sesiones y cookies (28–31) | ✅ |
 | 7 | Ficheros (32–35) | ⬜ |
 | 8 | Cazar bugs en mi propio código (36–43) | ⬜ |
 | 9 | Proyectos (44–47) | ⬜ |

@@ -49,7 +49,7 @@ $alumnos = [
     ['nombre' => 'Ana',  'nota' => 9.5],
     ['nombre' => 'Luis', 'nota' => 5.0],
     ['nombre' => 'Sara', 'nota' => 7.8],
-            ];
+];
 
 echo "<table border='1'>";
 
@@ -58,35 +58,34 @@ $suma = 0;
 $nota_max = $alumnos[0]['nota'];
 $nombre_max = $alumnos[0]['nombre'];
 
-foreach($alumnos as $alumno){
+foreach ($alumnos as $alumno) {
     $nombre = $alumno['nombre'];
     $calificacion = $alumno['nota'];
 
-    if($calificacion < 6){
+    if ($calificacion < 6) {
         $estilo = "style='color:red'";
-    }else{
+    } else {
         $estilo = "";
     }
 
-    if($calificacion > $nota_max){
+    if ($calificacion > $nota_max) {
         $nota_max = $calificacion;
         $nombre_max = $nombre;
     }
     $suma = $calificacion + $suma;
-   
+
     echo "<tr $estilo><td>$nombre</td><td>$calificacion</td></tr>";
-  
 }
 echo "</table>";
- $promedio = number_format($suma / count($alumnos), 2);
- echo 'Este es el promedio del grupo: '.$promedio;
+$promedio = number_format($suma / count($alumnos), 2);
+echo 'Este es el promedio del grupo: ' . $promedio;
 echo '<br>';
 
-echo 'el alumno con mejor calificacion es: '.$nombre_max.' y su nota es: '. $nota_max;
+echo 'el alumno con mejor calificacion es: ' . $nombre_max . ' y su nota es: ' . $nota_max;
 echo '<br>';
 
-usort($alumnos, fn($a, $b) =>$b['nota']<=> $a['nota']);
+usort($alumnos, fn($a, $b) => $b['nota'] <=> $a['nota']);
 
-echo '<pre>'; print_r($alumnos); echo '</pre>';
-
-?>
+echo '<pre>';
+print_r($alumnos);
+echo '</pre>';
